@@ -1,11 +1,11 @@
-[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/PepikVaio/reMarkable_re-Planner)
-[![cs](https://img.shields.io/badge/lang-cs-springgreen.svg)](https://github.com/PepikVaio/reMarkable_re-Planner/blob/main/.language_cs/README.cs.md)
-[![podporováno: rM1](https://img.shields.io/badge/rM1-supported-green)](https://remarkable.com/store/remarkable)
-[![podporováno: rM2](https://img.shields.io/badge/rM2-supported-green)](https://remarkable.com/store/remarkable-2)
-[![podporováno: rMPPure](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pure)
-[![podporováno: rMPP](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pro)
-[![podporováno: FW](https://img.shields.io/badge/fw_3.xx-supported-green)]()
-[![podporováno: iPad](https://img.shields.io/badge/iPad-supported-blueviolet)](https://www.apple.com/cz/ipad/)
+[![jazyk](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/PepikVaio/reMarkable_re-Planner)
+[![jazyk](https://img.shields.io/badge/lang-cs-springgreen.svg)](https://github.com/PepikVaio/reMarkable_re-Planner/blob/main/.language_cs/README.cs.md)
+[![rM1](https://img.shields.io/badge/rM1-supported-green)](https://remarkable.com/store/remarkable)
+[![rM2](https://img.shields.io/badge/rM2-supported-green)](https://remarkable.com/store/remarkable-2)
+[![rMPPure](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pure)
+[![rMPP](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pro)
+[![FW](https://img.shields.io/badge/fw_3.xx-supported-green)]()
+[![iPad](https://img.shields.io/badge/iPad-supported-blueviolet)](https://www.apple.com/cz/ipad/)
 
 
 # re-Planner!
@@ -41,7 +41,7 @@ K dispozici je verze lite, která je zcela zdarma a neobsahuje žádné omezení
 
 Také můžete zakoupit verzi na etsy, která neobsahuje vodoznak.
 
-[![cs](https://img.shields.io/badge/shop-etsy-orange.svg)](https://www.etsy.com/shop/WajsarJosef)
+[![obchod](https://img.shields.io/badge/shop-etsy-orange.svg)](https://www.etsy.com/shop/WajsarJosef)
 
 * Pokud budete mít zájem o verzi PRO, která neobsahuje vodoznak a přidává možnost plně si plánovač nakonfigurovat, neváhejte mě kontaktovat.
 
