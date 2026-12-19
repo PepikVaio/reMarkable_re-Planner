@@ -18,7 +18,7 @@ For better traceability, please add the payment information in your banking
 ## LITE Version
 * includes watermark in the calendar
 
-[![price: free](https://img.shields.io/badge/price:-free-blue)]()
+[![price: free](https://img.shields.io/badge/price:-free-blue)](https://github.com/PepikVaio/reMarkable_re-Planner/blob/main/.payment/%24/13%2C00%20%24.png)
 
 ## PRO Version
 * removes watermark from the calendar
