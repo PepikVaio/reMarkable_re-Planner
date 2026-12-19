@@ -6,22 +6,22 @@
 [![supported: FW](https://img.shields.io/badge/fw_3.xx-supported-green)]()
 [![supported: iPad](https://img.shields.io/badge/iPad-supported-blueviolet)](https://www.apple.com/cz/ipad/)
 
+
 # re-Planner!
 
-Pdf calendar for reMarkable 1, 2, rmpp and more!
+Pdf calendar for reMarkable 1, 2, rmppro, rmppure and more!
 * since 2024 is compatible with reMarkable fw 3.xx
 * no hacks needed
 
 ## Description
 
-This is a template for reMarkable 1 and 2 in PDF format that can be modified or used as is completely free of charge
+This is a template for reMarkable 1, 2, paper pro a paper pure in PDF format that can be modified or used as is completely free of charge
 * if you are interested in customization, feel free to contact me
 * please pay attention to the license terms for further information and payment terms
 
 Can also be used on other devices
 * tested - iPad | Onyx Boox Note Air 4C | Onyx Boox Go 10.3
 * not tested - Supernote | Kindle Scribe
-
 
 ## Getting Started
 
@@ -44,20 +44,29 @@ You can also purchase a version on etsy that does not include the watermark.
 
 * If you are interested in the PRO version, which does not include the watermark and adds the ability to fully configure the scheduler, feel free to contact me
 
-
 ### Installation
 Just upload to reMarkable via the official reMarkable app or web interface
-
 
 ### Using
 Enjoy planning :)
 
-
 ## Help
 Create issues if you find a problem
 
-
 ## Version history
+
+2027
+* version 1.0 is no longer available (without the endless page)
+* fixed a broken layout in "Weekly Planner 27"
+* texts on the "Contents" page are now all on two lines
+* removed the link to the separate "Work | Notes" and "Personal | Notes" pages in "Monthly Planner" (replaced by an endless page directly in the "Monthly Planner")
+* removed the link to the separate "Work | Notes" and "Personal | Notes" pages in "Daily Planner" (replaced by an endless page directly in the "Monthly Planner")
+* moved the "on-line / off-line" text in "Meeting minutes" to the submenu
+* preparation for using some pages with the toolbar open
+  - "Brainstorming Help page" - smaller image
+  - "Brainstorming Note #.." - smaller image (more space around it for notes)
+  - "Ishikawa diag. Help page" - smaller image, rotated by 90°
+  - "Ishikawa diag. Note #.." - smaller image, rotated by 90° (more space around it for notes)
 
 2026 (version 2.0 - new version)
 * bug fixes (holiday and important day 06/01/2026 added)
@@ -96,12 +105,10 @@ Create issues if you find a problem
 2023
 * first release
 
-
 ## Authors
 
 Wajsar Josef
 * Wajsar.Josef@hotmail.com
-
 
 ## Acknowledgements
 

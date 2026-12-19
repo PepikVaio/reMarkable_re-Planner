@@ -7,25 +7,21 @@
 [![supported: iPad](https://img.shields.io/badge/iPad-supported-blueviolet)](https://www.apple.com/cz/ipad/)
 
 
-
 # re-Planner!
 
-Pdf kalendář pro reMarkable 1, 2, rmpp a další!
+Pdf kalendář pro reMarkable 1, 2, rmppro, rmppure a další!
 * od roku 2024 je kompatibilní s verzí reMarkable fw 3.xx
 * nejsou potřeba žádné hacky
 
-
 ## Popis
 
-Jedná se o šablonu pro reMarkable 1 a 2 ve formátu pdf, kterou lze na přání upravit nebo používat tak jak je zcela zdarma
+Jedná se o šablonu pro reMarkable 1, 2, paper pro a paper pure ve formátu pdf, kterou lze na přání upravit nebo používat tak jak je zcela zdarma
 * pokud budete mít zájem o úpravu, neváhejte mě kontaktovat
 * věnujte prosím pozornost licenčním podmínkám, kde naleznete další informace a také podmínky platby
 
 Lze použít i na jiných zařízeních
 * testováno - iPad | Onyx Boox Note Air 4C | Onyx Boox Go 10.3
 * netestováno - Supernote | Kindle Scribe
-
-
 
 ## Začínáme
 
@@ -55,12 +51,23 @@ Stačí nahrát do reMarkable přes oficiální aplikaci reMarkable nebo webové
 ### Používání
 Užívejte si plánování :)
 
-
 ## Pomoc
 Vytvořte problémy, pokud najdete problém
 
-
 ## Historie verzí
+
+2027
+* verze 1.0 již není k dispozici (bez nekonečné stránky)
+* oprava špatného layoutu v "Týdenní přehled 27"
+* texty na stránce "Obsah" jsou nyní všechny ve dvou řádcích
+* odstraněný odkaz na samostatnou stránku "Pracovní | Poznámky" a "Osobní | Poznámky" v "Měsíční Plánovač" (nahrazeno nekonečnou stránkou přímo v "Měsíční Plánovač")
+* odstraněný odkaz na samostatnou stránku "Pracovní | Poznámky" a "Osobní | Poznámky" v "Denní Plánovač" (nahrazeno nekonečnou stránkou přímo v "Měsíční Plánovač")
+* přesunutý text "on-line / off-line" v "Zápis z jednání" do submenu
+* připrava na používání některých stránek s otevřeným panelem nástrojů
+  - "Brainstorming Nápov. stránka" - menší obrázek
+  - "Brainstorming Poznámka #.." - menší obrázek (více prostoru kolem pro poznámky)
+  - "Ishikawa diag. Nápov. stránka" - menší obrázek a otočený o 90°
+  - "Ishikawa diag. Poznámka #.." - menší obrázek a otočený o 90° (více prostoru kolem pro poznámky)
 
 2026 (verze 2.0 - nová verze)
 * opravy chyb (doplněn svátek a významný den 06/01/2026)
@@ -99,12 +106,10 @@ Vytvořte problémy, pokud najdete problém
 2023
 * první vydání
 
-
 ## Autoři
 
 Wajsar Josef
 * Wajsar.Josef@hotmail.com
-
 
 ## Poděkování
 
