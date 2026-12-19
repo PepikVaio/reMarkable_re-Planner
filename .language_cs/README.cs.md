@@ -28,7 +28,6 @@ Lze použít i na jiných zařízeních
 ### Požadavky
 
 Oficiální program od reMarkable nainstalovaný v PC nebo webové rozhraní reMarkable
-
 * [Desktop app](https://my.remarkable.com/device/desktop)
 * [Webové rozhraní](https://my.remarkable.com/myfiles)
 
@@ -37,7 +36,7 @@ K dispozici je verze lite, která je zcela zdarma a neobsahuje žádné omezení
 * obsahuje vodoznak
 * funkce, které nejsou dostupné ve verzi LITE nejsou dostupné ani ve verzi PRO nebo VIP!!!
 
-[![download](https://img.shields.io/badge/download-latest_release-slategray)](https://github.com/PepikVaio/reMarkable_re-Planner/releases)
+[![stažení](https://img.shields.io/badge/download-latest_release-slategray)](https://github.com/PepikVaio/reMarkable_re-Planner/releases)
 
 Také můžete zakoupit verzi na etsy, která neobsahuje vodoznak.
 
@@ -69,7 +68,9 @@ Vytvořte problémy, pokud najdete problém
   - "Ishikawa diag. Nápov. stránka" - menší obrázek a otočený o 90°
   - "Ishikawa diag. Poznámka #.." - menší obrázek a otočený o 90° (více prostoru kolem pro poznámky)
 
-2026 (verze 2.0 - nová verze)
+2026
+* verze 1.0 (stará verze, jako 2025)
+* verze 2.0 (nekonečná stránka)
 * opravy chyb (doplněn svátek a významný den 06/01/2026)
 * vylepšený obsah (obsahuje odsazení)
 * úprava velikosti záhlaví (změna velikosti panelu reMarkable)
@@ -88,8 +89,6 @@ Vytvořte problémy, pokud najdete problém
 * Nová sekce „Filmy, Knihy“
 * Smazaný nákupní vozík v LITE verzi (kontakt uveden na vrchní stránce)
 * Smazaná stránka verze PRO
-
-2026 (verze 1.0 - stará verze, jako 2025)
 
 2025
 * upravené číslování PRO verzí

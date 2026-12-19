@@ -68,7 +68,9 @@ Create issues if you find a problem
   - "Ishikawa diag. Help page" - smaller image, rotated by 90°
   - "Ishikawa diag. Note #.." - smaller image, rotated by 90° (more space around it for notes)
 
-2026 (version 2.0 - new version)
+2026
+* version 1.0 (old version like 2025)
+* version 2.0 (endless page)
 * bug fixes (holiday and important day 06/01/2026 added)
 * improved content (contains padding)
 * header size adjustment (reMarkable panel size change)
@@ -87,8 +89,6 @@ Create issues if you find a problem
 * new section "Movies, Books"
 * deleted shopping cart in LITE version (contact given on top page)
 * deleted PRO version page
-
-2026 (version 1.0 - old version like 2025)
 
 2025
 * adjusted numbering of PRO versions
