@@ -63,7 +63,7 @@ Vytvořte problémy, pokud najdete problém
 * odstraněný odkaz na samostatnou stránku "Pracovní | Poznámky" a "Osobní | Poznámky" v "Měsíční Plánovač" (nahrazeno nekonečnou stránkou přímo v "Měsíční Plánovač")
 * odstraněný odkaz na samostatnou stránku "Pracovní | Poznámky" a "Osobní | Poznámky" v "Denní Plánovač" (nahrazeno nekonečnou stránkou přímo v "Měsíční Plánovač")
 * přesunutý text "on-line / off-line" v "Zápis z jednání" do submenu
-* připrava na používání některých stránek s otevřeným panelem nástrojů
+* příprava na používání některých stránek s otevřeným panelem nástrojů
   - "Brainstorming Nápov. stránka" - menší obrázek
   - "Brainstorming Poznámka #.." - menší obrázek (více prostoru kolem pro poznámky)
   - "Ishikawa diag. Nápov. stránka" - menší obrázek a otočený o 90°
