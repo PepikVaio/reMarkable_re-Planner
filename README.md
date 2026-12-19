@@ -1,11 +1,11 @@
-[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/PepikVaio/reMarkable_re-Planner)
-[![cs](https://img.shields.io/badge/lang-cs-springgreen.svg)](https://github.com/PepikVaio/reMarkable_re-Planner/blob/main/.language_cs/README.cs.md)
-[![supported: rM1](https://img.shields.io/badge/rM1-supported-green)](https://remarkable.com/store/remarkable)
-[![supported: rM2](https://img.shields.io/badge/rM2-supported-green)](https://remarkable.com/store/remarkable-2)
-[![supported: rMPPure](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pure)
-[![supported: rMPP](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pro)
-[![supported: FW](https://img.shields.io/badge/fw_3.xx-supported-green)]()
-[![supported: iPad](https://img.shields.io/badge/iPad-supported-blueviolet)](https://www.apple.com/cz/ipad/)
+[![lang](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/PepikVaio/reMarkable_re-Planner)
+[![lang](https://img.shields.io/badge/lang-cs-springgreen.svg)](https://github.com/PepikVaio/reMarkable_re-Planner/blob/main/.language_cs/README.cs.md)
+[![rM1](https://img.shields.io/badge/rM1-supported-green)](https://remarkable.com/store/remarkable)
+[![rM2](https://img.shields.io/badge/rM2-supported-green)](https://remarkable.com/store/remarkable-2)
+[![rMPPure](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pure)
+[![rMPP](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pro)
+[![FW](https://img.shields.io/badge/fw_3.xx-supported-green)]()
+[![iPad](https://img.shields.io/badge/iPad-supported-blueviolet)](https://www.apple.com/cz/ipad/)
 
 
 # re-Planner!
@@ -41,7 +41,7 @@ There is a lite version that is completely free and contains no functionality re
 
 You can also purchase a version on etsy that does not include the watermark.
 
-[![cs](https://img.shields.io/badge/shop-etsy-orange.svg)](https://www.etsy.com/shop/WajsarJosef)
+[![shop](https://img.shields.io/badge/shop-etsy-orange.svg)](https://www.etsy.com/shop/WajsarJosef)
 
 * If you are interested in the PRO version, which does not include the watermark and adds the ability to fully configure the scheduler, feel free to contact me
 
