@@ -1,10 +1,11 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/PepikVaio/reMarkable_re-Planner)
 [![cs](https://img.shields.io/badge/lang-cs-springgreen.svg)](https://github.com/PepikVaio/reMarkable_re-Planner/blob/main/.language_cs/README.cs.md)
-[![supported: rM1](https://img.shields.io/badge/rM1-supported-green)](https://remarkable.com/store/remarkable)
-[![supported: rM2](https://img.shields.io/badge/rM2-supported-green)](https://remarkable.com/store/remarkable-2)
-[![supported: rMPP](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pro)
-[![supported: FW](https://img.shields.io/badge/fw_3.xx-supported-green)]()
-[![supported: iPad](https://img.shields.io/badge/iPad-supported-blueviolet)](https://www.apple.com/cz/ipad/)
+[![podporováno: rM1](https://img.shields.io/badge/rM1-supported-green)](https://remarkable.com/store/remarkable)
+[![podporováno: rM2](https://img.shields.io/badge/rM2-supported-green)](https://remarkable.com/store/remarkable-2)
+[![podporováno: rMPPure](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pure)
+[![podporováno: rMPP](https://img.shields.io/badge/rMPP-supported-green)](https://remarkable.com/products/remarkable-paper/pro)
+[![podporováno: FW](https://img.shields.io/badge/fw_3.xx-supported-green)]()
+[![podporováno: iPad](https://img.shields.io/badge/iPad-supported-blueviolet)](https://www.apple.com/cz/ipad/)
 
 
 # re-Planner!
